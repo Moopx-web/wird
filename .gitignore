@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-ssr/
+dist-single/
+dist-single-raw/
+src-tauri/target/
+*.local
+.env
+.DS_Store
+coverage/
+.vite/
+*.tsbuildinfo
+src-tauri/gen/schemas/
+src-tauri/db-test/target/
+التسطيب/
