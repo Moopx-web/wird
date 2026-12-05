@@ -16,10 +16,10 @@ export default function ProjectReadme() {
   const creationDate = meta.projectCreationDate || 'غير محدد';
 
   return (
-    <div className="mx-auto max-w-4xl space-y-7">
+    <div className="mx-auto max-w-5xl space-y-7">
       <PageHeader
         title="حول المشروع"
-        description="تعريف سريع بتطبيق وِرد، أهدافه، ومكان حفظ بياناتك."
+        description="تعريف بتطبيق وِرد، أهدافه، منصاته، وطريقة عمله."
         action={<Badge tone="primary">الإصدار {APP_VERSION_DISPLAY}</Badge>}
       />
 
@@ -33,24 +33,28 @@ export default function ProjectReadme() {
         </div>
         <p className="mt-6 text-sm leading-8 text-muted">
           وِرد تطبيق سطح مكتب عربي يعمل دون اتصال بالإنترنت، صُمم لمساعدة طلاب تحفيظ القرآن على تنظيم الحضور،
-          تسجيل الحفظ الجديد والمراجعة، ومتابعة التقدّم عبر إحصائيات محسوبة من السجلات الفعلية.
+          تسجيل الحفظ الجديد والمراجعة، ومتابعة التقدّم عبر إحصائيات محسوبة من السجلات الفعلية. جميع بياناتك تُحفظ
+          على جهازك فقط ولا تُرسل لأي خادم.
         </p>
       </Card>
 
       <div className="grid gap-6 md:grid-cols-2">
         <Card className="p-6">
-          <SectionTitle title="لماذا طُوّر؟" />
-          <p className="text-sm leading-8 text-muted">لتوفير أداة محلية بسيطة وموثوقة تُغني عن الجداول الورقية، وتحفظ بيانات الطالب على جهازه دون حساب أو اتصال أو خادم خارجي.</p>
+          <SectionTitle title="لماذا وِرد؟" />
+          <p className="text-sm leading-8 text-muted">
+            لتوفير أداة محلية بسيطة وموثوقة تُغني عن الجداول الورقية، وتحفظ بيانات الطالب على جهازه دون حساب أو اتصال أو خادم خارجي.
+          </p>
         </Card>
         <Card className="p-6">
           <SectionTitle title="المزايا الرئيسية" />
           <ul className="space-y-2 text-sm leading-7 text-muted">
-            <li>• تسجيل الحضور وتعديله.</li>
+            <li>• تسجيل الحضور وتعديله بأربع حالات.</li>
             <li>• جلسات حفظ جديد ومراجعة بأجزاء متعددة.</li>
             <li>• حساب الصفحات الكاملة والجزئية بدقة.</li>
             <li>• مسار حفظ عكسي من سورة الناس إلى أول القرآن.</li>
             <li>• إحصائيات وأهداف وخطط مراجعة.</li>
-            <li>• نسخ احتياطي قابل للاستيراد.</li>
+            <li>• نسخ احتياطي JSON قابل للاستيراد والاستعادة.</li>
+            <li>• حفظ تلقائي لكل تغييراتك.</li>
           </ul>
         </Card>
       </div>
