@@ -1,0 +1,8 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "identifier": "net.wird.desktop",
+  "minVersion": 24,
+  "icon": [
+    "icons/icon.png"
+  ]
+}

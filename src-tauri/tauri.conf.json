@@ -39,9 +39,5 @@
     "shortDescription": "Quran Memorization Management",
     "longDescription": "Wird is an offline desktop application for managing Quran attendance, memorization, revision and learning progress.",
     "category": "Education"
-  },
-  "android": {
-    "identifier": "net.wird.desktop",
-    "minVersion": 24
   }
 }
